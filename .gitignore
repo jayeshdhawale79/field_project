@@ -1,0 +1,15 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project folders
+data/
+notebook/
+
+# OS
+.DS_Store
+
